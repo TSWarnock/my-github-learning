@@ -10,3 +10,21 @@ I'm learning how to use GitHub & VS Code to collaborate with my team.
 - Branches
 - Pushing changes to GitHub
 - Collaborating with a team
+
+
+
+## About Me
+
+I'm currently learning collaborative software development.
+
+My goals are to:
+
+- Understand Git and GitHub
+- Work effectively with a development team
+- Build and manage software projects
+- Learn how to review other developers' code
+
+## Current Development
+
+Working on my first feature branch:
+feature-about-page
