@@ -1,5 +1,5 @@
-# <h1> My GitHub Learning Project </h1>
-## <h2> About this project </h2>
+# My GitHub Learning Project
+## About this project
 
 This is my first GitHub project.
 I'm learning how to use GitHub & VS Code to collaborate with my team.
